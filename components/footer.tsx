@@ -7,7 +7,7 @@ export function Footer() {
       <div className="container mx-auto px-6 py-16">
         {/* Only the bottom section remains */}
         <div className="border-t border-gray-200 mt-12 pt-8 flex flex-col items-center">
-          <p className="text-black text-[10px] mt-6 md:mt-2">© 2024 ELARAIN JEWELRY.</p>
+          <p className="text-black text-[10px] mt-6 md:mt-2">© 2024 accessoires twins.</p>
           <div className="flex flex-wrap justify-center md:justify-end space-x-3 mt-6 md:mt-2 text-[10px] tracking-wide uppercase text-black">
             <Link
               href="/politique-confidentialite"

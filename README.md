@@ -1,4 +1,4 @@
-# Elarain Jewelry - Premium Jewelry E-commerce
+# accessoires twins - Premium Jewelry E-commerce
 
 A luxury jewelry e-commerce website built with Next.js, featuring cash on delivery and premium jewelry packs.
 

@@ -6,7 +6,7 @@ export default function PolitiqueRemboursementPage() {
       <h1 className="text-3xl font-semibold mb-6">Politique de remboursement</h1>
       <div className="text-sm leading-relaxed text-black space-y-4">
         <p>
-          Chez ELARAIN, aucun remboursement n’est accepté après la livraison de votre commande.
+          Chez ACCESSOIRES TWINS, aucun remboursement n’est accepté après la livraison de votre commande.
         </p>
 
         <p>Cependant, nous nous engageons à vous échanger votre article dans les cas suivants&nbsp;:</p>

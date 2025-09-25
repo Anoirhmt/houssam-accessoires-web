@@ -6,7 +6,7 @@ export default function PolitiqueExpeditionPage() {
       <h1 className="text-3xl font-semibold mb-6">Politique d'expédition</h1>
       <div className="text-sm leading-relaxed text-black space-y-4">
         <p>
-          Cette politique d'expédition décrit nos modes de livraison, les délais estimés et les frais applicables pour vos commandes ELARAIN.
+          Cette politique d'expédition décrit nos modes de livraison, les délais estimés et les frais applicables pour vos commandes ACCESSOIRES TWINS.
         </p>
 
         <p className="font-medium">1. Zones de livraison</p>

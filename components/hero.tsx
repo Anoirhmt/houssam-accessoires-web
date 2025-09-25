@@ -14,7 +14,7 @@ export function Hero() {
     <section className="relative h-[50vh] sm:h-[100dvh] min-h-[300px] sm:min-h-[600px] overflow-hidden">
       {/* Background Image */}
       <Image
-        src="https://drive.google.com/uc?export=view&id=1KIcQj46EItlsooVyvdQYaZ9hl5_kZP1U"
+        src="https://drive.google.com/uc?export=view&id=1D4EuV1lIdQNB6t4e70ph3-y7-9b-jgW4"
         alt="Elarain Luxury Jewelry Collection"
         fill
         className="object-cover object-center"
@@ -30,23 +30,13 @@ export function Hero() {
       {/* Content */}
       <article className="relative z-10 container mx-auto px-6 h-full flex items-center">
         <header className="max-w-4xl flex flex-col items-start gap-4">
-          <Image
-            src="https://drive.google.com/uc?export=view&id=1PLkL-khSK6jEvcQuUZnbRycrf7zV0C4H"
-            alt="Elarain Jewelry Logo"
-            width={700}
-            height={300}
-            priority
-            className="w-auto h-32 sm:h-48 object-contain"
-          />
+          {/* Logo removed as requested */}
           {/* Hidden text for accessibility/SEO */}
-          <span className="sr-only">Elarain Jewelry</span>
+          <span className="sr-only">accesoires twins</span>
 
           {/* CTA Button */}
-          <Link href="/packs" passHref>
-            <Button variant="secondary"
-              className={`${architects.className} px-8 py-4 text-lg sm:px-12 sm:py-5 sm:text-xl bg-gradient-to-br from-white to-gray-100 border-2 border-[#ffc107] text-[#2c2c2c] rounded-[10px] shadow-[4px_4px_0_0_#b3b3b3] transition-all duration-300 hover:bg-[#ffc107] hover:text-[#2c2c2c] hover:shadow-[0_0_12px_#ffc10780,2px_2px_0_0_#999] hover:translate-x-[2px] hover:translate-y-[2px]`}>
-              Voir le pack
-            </Button>
+          <Link href="/packs" role="button" className="golden-button">
+            <span className="golden-text">View the pack</span>
           </Link>
         </header>
       </article>

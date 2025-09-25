@@ -30,7 +30,7 @@ export default async function PacksPage({
     <main className="container mx-auto px-6 py-16">
       <header className="mb-16 text-center">
         <h1 className="mb-6 text-5xl font-serif font-semibold uppercase tracking-wide text-black">
-          Jewelry Packs
+          packs
         </h1>
       </header>
 

@@ -74,26 +74,12 @@ export function ProductDetails({ product }: ProductDetailsProps) {
       <div className="space-y-8">
         <div>
           <h1 className="text-5xl font-serif font-semibold uppercase tracking-wide mb-3 text-black">{product.name}</h1>
-          <div className="mb-4">
-              {product.inStock ? (
-              <Badge className="bg-green-100 text-green-800 border-0">
-                In Stock
-              </Badge>
-            ) : (
-              <Badge variant="destructive" className="border-0">
-                Out of Stock
-              </Badge>
-            )}
-            </div>
         </div>
 
         <div className="flex items-center space-x-4">
           <span className="text-lg font-semibold text-black">{formatPrice(product.price)}</span>
           {product.originalPrice && (
-            <>
-              <span className="text-sm text-gray-500 line-through">{formatPrice(product.originalPrice)}</span>
-              <Badge className="bg-green-100 text-green-800 border-0">Save {discountPercentage}%</Badge>
-            </>
+            <span className="text-sm text-gray-500 line-through">{formatPrice(product.originalPrice)}</span>
           )}
         </div>
 

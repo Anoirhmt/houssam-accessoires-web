@@ -62,7 +62,6 @@ export function PackCard({ product }: PackCardProps) {
 
         <div className="flex items-center justify-between">
           <span className="text-base font-semibold text-black whitespace-nowrap">{formatPrice(product.price)}</span>
-          <Badge className="bg-green-100 text-green-800 border-0 px-1.5 py-0.5 text-[8px]">SAVE 20%</Badge>
         </div>
       </div>
     </Link>

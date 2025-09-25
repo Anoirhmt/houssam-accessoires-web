@@ -1,4 +1,4 @@
-const GOOGLE_SHEET_API_URL = 'https://script.google.com/macros/s/AKfycbwKVHmzlYwlj3igVqBe17WMMgZq_3VZ8nYKZ2GKRzGRKBSyywmZO2hAutgdvLPr26SdBw/exec';
+const GOOGLE_SHEET_API_URL = 'https://script.google.com/macros/s/AKfycby-69SX50Swk42rDwqPl9XJCaO9EppBpWBhlw9TUIXCoJNypEq3QMr8xpQ7ykkxNHDX/exec';
 
 export async function getProducts() {
   try {

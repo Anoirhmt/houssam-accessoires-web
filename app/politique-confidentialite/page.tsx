@@ -6,7 +6,7 @@ export default function PolitiqueConfidentialitePage() {
       <h1 className="text-3xl font-semibold mb-6">Politique de confidentialité</h1>
       <div className="text-sm leading-relaxed text-black space-y-4">
         <p>
-          Cette politique de confidentialité explique comment ELARAIN collecte, utilise et protège vos informations personnelles lorsque vous visitez notre site ou effectuez un achat.
+          Cette politique de confidentialité explique comment ACCESSOIRES TWINS collecte, utilise et protège vos informations personnelles lorsque vous visitez notre site ou effectuez un achat.
         </p>
 
         <p className="font-medium">1. Données collectées</p>
@@ -37,7 +37,7 @@ export default function PolitiqueConfidentialitePage() {
         </ul>
 
         <p>
-          Pour exercer l'un de ces droits, contactez-nous à : +212 693-011454.
+          Pour exercer l'un de ces droits, contactez-nous à : 212690751065.
         </p>
 
         <p className="mt-4">Dernière mise à jour : 01/06/2024.</p>

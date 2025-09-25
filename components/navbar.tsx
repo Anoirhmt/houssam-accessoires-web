@@ -33,32 +33,33 @@ export function Navbar() {
         <div className="flex items-center justify-between h-24">
           {/* Logo */}
           <Link href="/" className="flex items-center transition-transform duration-300 hover:scale-[1.02]">
-            <Image src="https://drive.google.com/uc?export=view&id=1YE4NKI5d_Jj7-S_8lW4vJQFyLFh6HxI4" alt="Elarain Jewelry" width={240} height={96} className="h-20 w-auto" />
+            <Image src="https://drive.google.com/uc?export=view&id=1c4dlaXxbXkTMstmRtTBEpdDhMGwLKK2S" alt="accesoires twins" width={150} height={60} className="h-10 w-auto translate-y-[2px]" />
           </Link>
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-16">
             <Link
               href="/"
-              className="text-gray-600 hover:text-black/90 transition-all duration-200 font-medium text-sm tracking-wider uppercase relative group"
+              className={`text-gray-600 hover:text-black/90 transition-all duration-200 font-medium text-sm relative normal-case ${router.pathname === '/' ? 'text-black' : ''}`}
             >
-              Home
-              <span className="absolute bottom-0 left-0 w-0 h-[1px] bg-black transition-all duration-300 group-hover:w-full"></span>
+              HOME
+              <span className={`absolute bottom-0 left-0 w-full h-[1px] bg-black ${router.pathname === '/' ? 'block' : 'hidden'}`}></span>
             </Link>
             <Link
               href="/products"
-              className="text-gray-600 hover:text-black/90 transition-all duration-200 font-medium text-sm tracking-wider uppercase relative group"
+              className={`text-gray-600 hover:text-black/90 transition-all duration-200 font-medium text-sm relative normal-case ${router.pathname === '/products' ? 'text-black' : ''}`}
             >
-              Collection
-              <span className="absolute bottom-0 left-0 w-0 h-[1px] bg-black transition-all duration-300 group-hover:w-full"></span>
+              ACCESSOIRES
+              <span className={`absolute bottom-0 left-0 w-full h-[1px] bg-black ${router.pathname === '/products' ? 'block' : 'hidden'}`}></span>
             </Link>
             <Link
               href="/packs"
-              className="text-gray-600 hover:text-black/90 transition-all duration-200 font-medium text-sm tracking-wider uppercase relative group"
+              className={`text-gray-600 hover:text-black/90 transition-all duration-200 font-medium text-sm relative normal-case ${router.pathname === '/packs' ? 'text-black' : ''}`}
             >
-              Luxury Packs
-              <span className="absolute bottom-0 left-0 w-0 h-[1px] bg-black transition-all duration-300 group-hover:w-full"></span>
+              PACKS
+              <span className={`absolute bottom-0 left-0 w-full h-[1px] bg-black ${router.pathname === '/packs' ? 'block' : 'hidden'}`}></span>
             </Link>
+
 
           </div>
 
@@ -74,18 +75,22 @@ export function Navbar() {
               <Search className="h-5 w-5" />
              </Button>
             {searchOpen && (
-              <div className="absolute right-14 md:right-16 top-1/2 -translate-y-1/2 bg-white border border-gray-300 rounded-full flex items-center shadow-lg px-4 transition-all duration-300 focus-within:ring-2 focus-within:ring-black">
-                <input
-                  type="text"
-                  value={searchQuery}
-                  onChange={(e) => setSearchQuery(e.target.value)}
-                  placeholder="Recherche"
-                  className="outline-none text-sm w-52 md:w-64 bg-transparent placeholder-gray-400 flex-1"
-                   autoFocus
-                 />
-                 <button onClick={() => setSearchOpen(false)} className="p-1 text-gray-500 hover:text-gray-800 transition-colors">
-                   <X className="h-4 w-4" />
-                 </button>
+              <div className="absolute right-14 md:right-16 top-1/2 -translate-y-1/2">
+                <div className="search-group">
+                  <svg className="search-icon" aria-hidden="true" viewBox="0 0 24 24">
+                    <g>
+                      <path d="M21.53 20.47l-3.66-3.66C19.195 15.24 20 13.214 20 11c0-4.97-4.03-9-9-9s-9 4.03-9 9 4.03 9 9 9c2.215 0 4.24-.804 5.808-2.13l3.66 3.66c.147.146.34.22.53.22s.385-.073.53-.22c.295-.293.295-.767.002-1.06zM3.5 11c0-4.135 3.365-7.5 7.5-7.5s7.5 3.365 7.5 7.5-3.365 7.5-7.5 7.5-7.5-3.365-7.5-7.5z"></path>
+                    </g>
+                  </svg>
+                  <input
+                    type="search"
+                    value={searchQuery}
+                    onChange={(e) => setSearchQuery(e.target.value)}
+                    placeholder="Search"
+                    className="search-input"
+                    autoFocus
+                  />
+                </div>
               </div>
             )}
 
@@ -93,7 +98,7 @@ export function Navbar() {
               <Button variant="ghost" size="icon" className="relative hover:bg-gray-50/50 transition-colors duration-300">
                 <ShoppingBag className="h-5 w-5 text-gray-800" />
                 {itemCount > 0 && (
-                  <Badge className="absolute -top-2 -right-2 h-5 w-5 flex items-center justify-center p-0 text-xs bg-gradient-to-r from-amber-400 to-yellow-300 text-black shadow-sm">
+                  <Badge className="absolute -top-2 -right-2 h-5 w-5 flex items-center justify-center p-0 text-xs bg-black text-white shadow-sm">
                     {itemCount}
                   </Badge>
                 )}

@@ -107,6 +107,40 @@
     box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4), 0 10px 10px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.15);
   }
 
+  /* Modern h2 styles */
+  .section-heading {
+    @apply text-3xl lg:text-4xl font-serif font-light text-black mb-8 tracking-wide;
+    position: relative;
+  }
+
+  .section-heading::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 2px;
+    background: linear-gradient(135deg, #d4af37 0%, #ffd700 50%, #d4af37 100%);
+    border-radius: 1px;
+  }
+
+  .section-heading-left {
+    @apply text-2xl lg:text-3xl font-serif font-light text-black mb-6 tracking-wide;
+    position: relative;
+  }
+
+  .section-heading-left::after {
+    content: '';
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+    width: 40px;
+    height: 2px;
+    background: linear-gradient(135deg, #d4af37 0%, #ffd700 50%, #d4af37 100%);
+    border-radius: 1px;
+  }
+
   @media (max-width: 640px) {
       .grid {
          gap: 40px !important;
@@ -151,4 +185,138 @@
   .text-balance {
     text-wrap: balance;
   }
+}
+
+/* From Uiverse.io by elijahgummer */
+.golden-button {
+  touch-action: manipulation;
+  display: inline-block;
+  outline: none;
+  font-family: inherit;
+  font-size: 1em;
+  box-sizing: border-box;
+  border: none;
+  border-radius: 0.3em;
+  height: 2.75em;
+  line-height: 2.5em;
+  text-transform: uppercase;
+  padding: 0 1em;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(110, 80, 20, 0.4),
+    inset 0 -2px 5px 1px rgba(139, 66, 8, 1),
+    inset 0 -1px 1px 3px rgba(250, 227, 133, 1);
+  background-image: linear-gradient(
+    160deg,
+    #a54e07,
+    #b47e11,
+    #fef1a2,
+    #bc881b,
+    #a54e07
+  );
+  border: 1px solid #a55d07;
+  color: rgb(120, 50, 5);
+  text-shadow: 0 2px 2px rgba(250, 227, 133, 1);
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  background-size: 100% 100%;
+  background-position: center;
+}
+
+.golden-button:focus,
+.golden-button:hover {
+  background-size: 150% 150%;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.19), 0 6px 6px rgba(0, 0, 0, 0.23),
+    inset 0 -2px 5px 1px #b17d10, inset 0 -1px 1px 3px rgba(250, 227, 133, 1);
+  border: 1px solid rgba(165, 93, 7, 0.6);
+  color: rgba(120, 50, 5, 0.8);
+}
+
+.golden-button:active {
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(110, 80, 20, 0.4),
+    inset 0 -2px 5px 1px #b17d10, inset 0 -1px 1px 3px rgba(250, 227, 133, 1);
+}
+
+.golden-text {
+  color: rgb(120, 50, 5);
+  text-shadow: 0 2px 2px rgba(250, 227, 133, 1);
+}
+
+.kabak-button {
+  height: 50px;
+  margin: 5px;
+  width: 120px;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  font-family: Consolas, "Courier New", monospace;
+  border: solid #e5e7eb 1px;
+  font-size: 16px;
+  color: #2c2c2c;
+  transition: 500ms;
+  border-radius: 5px;
+  background: linear-gradient(145deg, #ffffff, #f5f5f5);
+  box-shadow: -1px -5px 15px rgba(0,0,0,0.06), 5px 5px 15px rgba(0,0,0,0.08),
+    inset 5px 5px 10px rgba(255,255,255,0.9), inset -5px -5px 10px rgba(0,0,0,0.02);
+}
+
+.kabak-button:hover {
+  box-shadow: 1px 1px 13px rgba(0,0,0,0.08), -1px -1px 13px rgba(0,0,0,0.12);
+  color: #1f2937;
+  transition: 500ms;
+}
+
+.kabak-button:active {
+  box-shadow: 1px 1px 13px rgba(0,0,0,0.1), -1px -1px 33px rgba(0,0,0,0.15);
+  color: #1f2937;
+  transition: 100ms;
+}
+
+/* Uiverse-styled search input */
+.search-group {
+  display: flex;
+  line-height: 28px;
+  align-items: center;
+  position: relative;
+  max-width: 190px;
+}
+
+@media (min-width: 1024px) {
+  .search-group {
+    max-width: 320px;
+  }
+}
+
+.search-input {
+  width: 100%;
+  height: 40px;
+  line-height: 28px;
+  padding: 0 1rem;
+  padding-left: 2.5rem;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  outline: none;
+  background-color: #f3f3f4;
+  color: #0d0c22;
+  transition: .3s ease;
+}
+
+.search-input::placeholder {
+  color: #9e9ea7;
+}
+
+.search-input:focus,
+.search-input:hover {
+  outline: none;
+  border-color: rgba(234,76,137,0.4);
+  background-color: #fff;
+  box-shadow: 0 0 0 4px rgb(234 76 137 / 10%);
+}
+
+.search-icon {
+  position: absolute;
+  left: 1rem;
+  fill: #9e9ea7;
+  width: 1rem;
+  height: 1rem;
 }

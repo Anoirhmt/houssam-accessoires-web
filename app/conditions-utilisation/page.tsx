@@ -6,7 +6,7 @@ export default function ConditionsUtilisationPage() {
       <h1 className="text-3xl font-semibold mb-6">Conditions d'utilisation</h1>
       <div className="text-sm leading-relaxed text-black space-y-4">
         <p>
-          En accédant au site ELARAIN ou en effectuant un achat, vous acceptez les présentes conditions d'utilisation.
+          En accédant au site ACCESSOIRES TWINS ou en effectuant un achat, vous acceptez les présentes conditions d'utilisation.
         </p>
 
         <p className="font-medium">1. Utilisation du site</p>
@@ -17,17 +17,17 @@ export default function ConditionsUtilisationPage() {
 
         <p className="font-medium">2. Propriété intellectuelle</p>
         <p>
-          Tous les contenus présents sur le site (textes, images, marques et logos) sont la propriété exclusive d'ELARAIN ou de ses partenaires. Toute reproduction ou utilisation sans autorisation écrite est strictement interdite.
+          Tous les contenus présents sur le site (textes, images, marques et logos) sont la propriété exclusive d'ACCESSOIRES TWINS ou de ses partenaires. Toute reproduction ou utilisation sans autorisation écrite est strictement interdite.
         </p>
 
         <p className="font-medium">3. Limitation de responsabilité</p>
         <p>
-          ELARAIN ne pourra être tenu responsable des dommages directs ou indirects résultant de l'utilisation ou de l'impossibilité d'utiliser le site.
+          ACCESSOIRES TWINS ne pourra être tenu responsable des dommages directs ou indirects résultant de l'utilisation ou de l'impossibilité d'utiliser le site.
         </p>
 
         <p className="font-medium">4. Modifications</p>
         <p>
-          ELARAIN se réserve le droit de modifier ces conditions à tout moment. Les nouvelles conditions seront publiées sur cette page.
+          ACCESSOIRES TWINS se réserve le droit de modifier ces conditions à tout moment. Les nouvelles conditions seront publiées sur cette page.
         </p>
 
         <p className="mt-4">Dernière mise à jour : 01/06/2024.</p>

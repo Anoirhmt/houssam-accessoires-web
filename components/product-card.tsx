@@ -38,11 +38,7 @@ export function ProductCard({ product }: ProductCardProps) {
           sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
         />
         
-        {discountPercentage > 0 && (
-          <Badge className="absolute top-4 left-4 bg-green-100 text-green-800 border-0 px-2 py-0.5 text-[10px] tracking-wider hover:bg-green-100 hover:text-green-800 z-10">
-            -{discountPercentage}%
-          </Badge>
-        )}
+
       </div>
       
       <div className="relative bg-white pt-3">

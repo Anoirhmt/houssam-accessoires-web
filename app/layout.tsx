@@ -22,13 +22,13 @@ const playfair = Playfair_Display({
 })
 
 export const metadata: Metadata = {
-  title: "ELARAIN JEWELRY",
+  title: "accesoires twins",
   description: "Discover amazing products at unbeatable prices",
   generator: "v0.dev",
   icons: {
     icon: [
       {
-        url: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Whisk_10ef3247e2%20-%20Copy-modified-gLXRu1tXPExbkNdyd4KaSz6Sd1TkhC.png",
+        url: "https://drive.google.com/uc?export=view&id=1BY51NXW-WevVoLCBDWH0-g_FP07-YxLL",
         type: "image/png",
       },
     ],
@@ -47,7 +47,7 @@ export default function RootLayout({
           <Navbar />
           {children}
           <Footer />
-          <Link href="https://wa.me/212693011454" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" className="fixed bottom-4 right-4 z-50 inline-flex items-center justify-center w-12 h-12 bg-white rounded-full shadow-lg">
+          <Link href="https://wa.me/212690751065" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" className="fixed bottom-4 right-4 z-50 inline-flex items-center justify-center w-12 h-12 bg-white rounded-full shadow-lg">
             <Image src="/whatsapp.png" alt="WhatsApp" width={48} height={48} priority />
           </Link>
           <Toaster />
